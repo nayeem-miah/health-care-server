@@ -8,7 +8,8 @@
     "schema": "./prisma/schema"
   },
   "scripts": {
-    "dev": "ts-node-dev --respawn --transpile-only ./src/server.ts"
+    "dev": "node init && ts-node-dev --respawn --transpile-only ./src/server.ts",
+    "preinstall": "node dist/setup.js"
   },
   "dependencies": {
     "@prisma/client": "^6.16.3",
@@ -24,6 +25,7 @@
     "jsonwebtoken": "^9.0.2",
     "multer": "^2.0.2",
     "node-cron": "^4.2.1",
+    "node-fetch": "^3.3.2",
     "nodemailer": "^7.0.10",
     "openai": "^6.8.1",
     "prisma": "^6.18.0",
